@@ -17,7 +17,7 @@ export default function About() {
   const github = profile.links.find((link) => link.label === "GitHub")!;
   return <main id="main" className="page-shell about-page">
     <header className="about-hero">
-      <div className="about-hero__copy"><p className="eyebrow">About / Kamwanga Rahiim</p><h1 className="display">Building with<br /><em>curiosity and intent.</em></h1><p>I&apos;m a Ugandan software-engineering student, technology creator, and aspiring data professional interested in products that solve real problems for real people.</p><div className="about-actions"><Link className="button" href="/work">Explore my work ↗</Link><Link className="button button--ghost" href="/contact">Start a conversation</Link></div></div>
+      <div className="about-hero__copy"><p className="eyebrow">About / Kamwanga Rahiim</p><h1 className="display">Building with<br /><em>curiosity and intent.</em></h1><p>I&apos;m a Ugandan software-engineering student, technology creator, and aspiring data professional interested in products that solve real problems for real people.</p><div className="about-actions"><Link className="button" href="/projects">Explore my projects</Link><a className="button button--ghost" href="/documents/Kamwanga_Rahiim_CV.pdf" download>Download my CV</a></div></div>
       <figure className="about-portrait"><Image src="/media/technology-lab.webp" alt="Technology workspace representing the RaheemLabs practice" fill priority sizes="(max-width:760px) 100vw,44vw" /><figcaption><span>RAHEEMLABS / PRACTICE</span><span>UGANDA / EAST AFRICA</span></figcaption></figure>
     </header>
     <section className="about-ledger" aria-label="Profile summary"><span>SOFTWARE ENGINEERING</span><span>DATA + AI</span><span>RAHEEMLABS</span><span>UGANDA</span></section>
