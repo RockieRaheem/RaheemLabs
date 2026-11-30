@@ -25,3 +25,25 @@
 @media print{.cv-page{width:182mm;min-height:0;padding:0}.cv-header h1{font-size:34pt}.cv-page p{font-size:8.2pt}.cv-page section{break-inside:avoid}.cv-page footer{margin-top:4mm}@page{size:A4;margin:12mm 14mm}}
 
 @media print{.cv-page{width:100%;zoom:.72}.cv-page section{break-inside:auto}}
+
+@media print{
+  html,body{background:#fff!important;color:#17201b!important}
+  .cv-page{box-sizing:border-box;width:auto!important;min-height:0!important;margin:0!important;padding:0!important;background:#fff!important;box-shadow:none!important;zoom:1!important}
+  .cv-header{grid-template-columns:minmax(0,1fr) 52mm;gap:9mm;padding-bottom:5mm}
+  .cv-header h1{margin:1.5mm 0 2mm;font-size:29pt;line-height:.92}
+  .cv-kicker{font-size:6.5pt!important}.cv-intro{font-size:8pt!important;line-height:1.35!important}
+  .cv-header address{gap:1mm;font-size:7.3pt}
+  .cv-body{grid-template-columns:minmax(0,1fr) 51mm;gap:8mm}
+  .cv-page section{padding-top:3.2mm;break-inside:auto}
+  .cv-page h2{margin-bottom:2mm;font-size:6.6pt}
+  .cv-main article{padding-bottom:2.1mm}
+  .cv-main article div{padding-bottom:.7mm}
+  .cv-main h3{font-size:9.2pt}.cv-main article span{font-size:6.5pt}
+  .cv-page p{margin-top:.8mm;font-size:7.25pt;line-height:1.32}
+  .cv-side{padding-left:5mm}.cv-side section+section{padding-top:2.5mm}
+  .cv-role{padding-bottom:1.2mm;margin-bottom:1.2mm!important}
+  .cv-side section:nth-child(2) p{margin:0 .8mm .8mm 0;padding:.8mm 1.4mm;font-size:6.5pt}
+  .cv-recognition p{padding:1.8mm}
+  .cv-page footer{margin-top:3mm;padding-top:2mm;font-size:6.2pt}
+  @page{size:A4;margin:15mm}
+}
